@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact - Mon site personnel</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="contact">
+<header id ="entete"> </header>
+<script src="../js/header.js"></script>
+<main>
+    <section><h2>Contact</h2>
+<form action="mailto:ahmed.bouarada2@gmail.com" method="POST" enctype="text/plain">
+    <fieldset>
+        <legend>Écrivez-moi</legend>
+        <label for="nom">Nom et prénom</label>
+        <input type="text" id="nom" name="name" placeholder="Votre nom" required>
+        <label for="mail">Adresse email</label>
+        <input type="email" id="mail" name="email" placeholder="exemple@gmail.com" pattern="[^@ ]+@[^@ ]+\.[a-zA-Z]{2,}" required>
+        <label for="msg">Message</label>
+        <textarea id="msg" name="message" rows="6" minlength="10" required></textarea>
+        <input type="submit" value="Envoyer"> 
+        <input type="reset" value="Effacer">
+    </fieldset>
+</form>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2026 Ahmed Bouarada - <i class="fa-solid fa-envelope"></i> ahmed.bouarada2@gmail.com </p>
+</footer>
+
+</body>
+</html>
